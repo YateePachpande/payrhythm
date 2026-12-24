@@ -7,6 +7,10 @@ An interactive fintech web app prototype for gig workers, delivery partners, fre
 **Live demo:** https://payrhythm.vercel.app  
 Use "Continue with Ravi's demo account" on the login page to explore without signing up.
 
+## Presentation
+
+The project presentation is in [`presentation/PayRhythm_YateePachpande.pptx`](presentation/PayRhythm_YateePachpande.pptx).
+
 ## What is in the app
 
 - **Landing page:** the problem, the solution, how it works, key features and an interactive timeline that shows bills moving to just after payday.
