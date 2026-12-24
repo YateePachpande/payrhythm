@@ -2,7 +2,7 @@
 
 **PayRhythm helps your bills match the days you get paid.**
 
-An interactive fintech web app prototype for gig workers, delivery partners, freelancers and other people with irregular income. Bills such as loan EMIs and card payments fall on fixed dates, but income does not. PayRhythm forecasts when money may run short, warns early, helps plan which bill to pay first, builds a small safety fund and watches the credit record for mistakes.
+PayRhythm helps improve a credit score by preventing missed payments, because on-time payment is the biggest factor in a score. It learns when a worker with uneven income gets paid and warns them early if money may run short before a due date. It then helps them ask for a due date just after payday, tells them which bill to pay first, and keeps a small safety fund to cover any gap. Fewer late payments reported means a stronger record over time, and a monthly check catches mistakes in the credit record.
 
 **Live demo:** https://payrhythm.vercel.app  
 Use "Continue with Ravi's demo account" on the login page to explore without signing up.
@@ -30,8 +30,6 @@ The prototype uses a hybrid idea:
 
 - All financial data, credit scores and results are **simulated sample data**.
 - There is no bank or credit bureau connection, and no real money moves.
-- PayRhythm cannot change or guarantee a credit score. A lender decides on any change to a due date.
-- Accounts and data are stored only in the visitor's browser (local storage). Passwords are never sent anywhere. Do not use a real password.
 
 ## Tech stack
 
